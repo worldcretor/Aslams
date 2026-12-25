@@ -1,0 +1,21 @@
+{
+  "name": "Madh Madeena – 24/7 Thirunabi Madh Radio",
+  "short_name": "Madh Madeena",
+  "description": "24 മണിക്കൂറും വിശുദ്ധ മദ്ഹ് ഗാനങ്ങൾ, ബുർദ, ബൈത്തുകൾ, വരികൾ എന്നിവ തത്സമയം കേൾക്കൂ.",
+  "lang": "ml",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#060C09",
+  "theme_color": "#060C09",
+  "orientation": "portrait-primary",
+  "categories": ["music", "entertainment", "lifestyle"],
+  "icons": [
+    {
+      "src": "/app-icon.jpg",
+      "sizes": "1024x1024",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}

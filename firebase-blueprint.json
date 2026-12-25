@@ -1,0 +1,60 @@
+{
+  "entities": {
+    "Song": {
+      "title": "Song",
+      "description": "Admin uploaded Madh song metadata",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128 },
+        "titleMl": { "type": "string", "maxLength": 300 },
+        "titleEn": { "type": "string", "maxLength": 300 },
+        "munshid": { "type": "string", "maxLength": 200 },
+        "munshidEn": { "type": "string", "maxLength": 200 },
+        "category": { "type": "string", "maxLength": 100 },
+        "durationSec": { "type": "number" },
+        "durationFormatted": { "type": "string", "maxLength": 30 },
+        "lyrics": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "ml": { "type": "string", "maxLength": 1000 },
+              "en": { "type": "string", "maxLength": 1000 }
+            }
+          }
+        },
+        "spiritualMeaning": { "type": "string", "maxLength": 2000 },
+        "spiritualMeaningEn": { "type": "string", "maxLength": 2000 },
+        "uploadedBy": { "type": "string", "maxLength": 150 },
+        "uploadedAt": { "type": "number" },
+        "fileName": { "type": "string", "maxLength": 300 },
+        "fileSizeFormatted": { "type": "string", "maxLength": 50 },
+        "totalChunks": { "type": "number" },
+        "isCustomUploaded": { "type": "boolean" },
+        "playCount": { "type": "number" }
+      },
+      "required": ["id", "titleMl", "titleEn", "munshid", "durationSec", "uploadedAt"]
+    },
+    "SongChunk": {
+      "title": "SongChunk",
+      "description": "Audio binary chunk (Base64)",
+      "type": "object",
+      "properties": {
+        "index": { "type": "number" },
+        "data": { "type": "string" },
+        "songId": { "type": "string", "maxLength": 128 }
+      },
+      "required": ["index", "data", "songId"]
+    }
+  },
+  "firestore": {
+    "/songs/{songId}": {
+      "schema": "Song",
+      "description": "Admin uploaded madh songs collection"
+    },
+    "/songs/{songId}/chunks/{chunkId}": {
+      "schema": "SongChunk",
+      "description": "Audio data binary chunks"
+    }
+  }
+}

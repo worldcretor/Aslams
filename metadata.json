@@ -1,0 +1,6 @@
+{
+  "name": "Madh Madeena - Thirunabi Madh Radio",
+  "description": "24/7 Malayalam Thirunabi Madh Songs, Burda, Baith, Lyrics and Live Radio Player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
